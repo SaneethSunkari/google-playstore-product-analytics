@@ -1,0 +1,67 @@
+{
+  "executive": {
+    "avg_rating": 4.173267447535383,
+    "total_apps": 8196,
+    "total_categories": 33,
+    "pct_free_apps": 92.65495363591995
+  },
+  "sentiment": {
+    "correlation": 0.3287641036829322,
+    "most_negative_category": "Game",
+    "most_negative_sentiment": 0.06671458228042042,
+    "largest_divergence_category": "Game"
+  },
+  "model": {
+    "precision": 0.8436179205409975,
+    "recall": 0.7933227344992051,
+    "f1": 0.8176976648914379,
+    "accuracy": 0.7286585365853658,
+    "top_driver_groups": [
+      [
+        "reviews",
+        0.366831994408667
+      ],
+      [
+        "size_mb",
+        0.2108117251976376
+      ],
+      [
+        "category",
+        0.18056285392613083
+      ],
+      [
+        "installs",
+        0.15061932658426866
+      ],
+      [
+        "avg_sentiment",
+        0.045928092161316124
+      ],
+      [
+        "content_rating",
+        0.0305614603344806
+      ],
+      [
+        "type",
+        0.014684547387499039
+      ]
+    ]
+  },
+  "segments": {
+    "star_share": 30.51488530990727,
+    "declining_share": 14.763299170326988
+  },
+  "memo": {
+    "findings": [
+      "Apps updated within the last 3 months average 4.25 stars, versus 4.05 for apps untouched for 2 or more years, a 0.19-point gap.",
+      "Apps in the 10M+ install tier average 4.32 stars versus 4.10 for apps below 100K installs, a 0.22-point gap in favor of the largest products.",
+      "Game shows the biggest rating-sentiment mismatch: 4.40 average rating but only 0.058 average sentiment.",
+      "Only 30.5% of apps land in the Star Apps segment, while 14.8% sit in the Declining Apps bucket, suggesting a meaningful share of scale is tied to aging products."
+    ],
+    "recommendations": [
+      "Prioritize update cadence for stale apps with real scale: recently updated apps hold a 0.19-point rating advantage over apps that have been idle for 2 or more years.",
+      "Use review text as a standing product health signal in Game and other mismatch categories, because written feedback is deteriorating before ratings visibly collapse.",
+      "Audit high-scale portfolios such as Communication for Declining Apps and apply the operating habits from Tier 1 products that are sustaining both reach and quality."
+    ]
+  }
+}

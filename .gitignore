@@ -1,0 +1,8 @@
+.DS_Store
+data/raw/*
+!data/raw/.gitkeep
+data/raw/googleplaystore.csv
+data/raw/googleplaystore_user_reviews.csv
+data/processed/*.db
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,5 @@
+install_tier,app_count,avg_rating,avg_reviews
+Tier 4: <100K,3202,4.1,277.0
+Tier 2: 1M-10M,2022,4.22,53608.0
+Tier 3: 100K-1M,1598,4.13,5470.0
+Tier 1: 10M+,1374,4.32,1438181.0

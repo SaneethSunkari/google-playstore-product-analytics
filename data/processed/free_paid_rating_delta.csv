@@ -1,0 +1,62 @@
+category,type,avg_rating,category_avg,delta_from_avg
+Art And Design,Free,4.34,4.54,-0.2
+Art And Design,Paid,4.73,4.54,0.2
+Auto And Vehicles,Free,4.18,4.39,-0.21
+Auto And Vehicles,Paid,4.6,4.39,0.21
+Beauty,Free,4.28,4.28,0.0
+Books And Reference,Free,4.35,4.31,0.04
+Books And Reference,Paid,4.28,4.31,-0.03
+Business,Free,4.1,4.09,0.01
+Business,Paid,4.08,4.09,-0.01
+Comics,Free,4.18,4.18,0.0
+Communication,Free,4.13,4.09,0.04
+Communication,Paid,4.06,4.09,-0.04
+Dating,Free,3.98,3.92,0.06
+Dating,Paid,3.85,3.92,-0.06
+Education,Free,4.34,4.55,-0.21
+Education,Paid,4.77,4.55,0.21
+Entertainment,Free,4.12,4.36,-0.24
+Entertainment,Paid,4.6,4.36,0.24
+Events,Free,4.44,4.44,0.0
+Family,Free,4.17,4.23,-0.06
+Family,Paid,4.29,4.23,0.06
+Finance,Free,4.13,3.98,0.15
+Finance,Paid,3.83,3.98,-0.15
+Food And Drink,Free,4.17,4.26,-0.09
+Food And Drink,Paid,4.35,4.26,0.09
+Game,Free,4.23,4.3,-0.07
+Game,Paid,4.37,4.3,0.07
+Health And Fitness,Free,4.24,4.31,-0.07
+Health And Fitness,Paid,4.39,4.31,0.08
+House And Home,Free,4.14,4.14,0.0
+Libraries And Demo,Free,4.18,4.18,0.0
+Lifestyle,Free,4.08,4.17,-0.08
+Lifestyle,Paid,4.25,4.17,0.08
+Maps And Navigation,Free,4.04,3.95,0.09
+Maps And Navigation,Paid,3.86,3.95,-0.09
+Medical,Free,4.15,4.19,-0.04
+Medical,Paid,4.23,4.19,0.04
+News And Magazines,Free,4.11,4.46,-0.34
+News And Magazines,Paid,4.8,4.46,0.34
+Parenting,Free,4.34,3.84,0.5
+Parenting,Paid,3.35,3.84,-0.49
+Personalization,Free,4.3,4.38,-0.08
+Personalization,Paid,4.45,4.38,0.08
+Photography,Free,4.16,4.08,0.08
+Photography,Paid,4.01,4.08,-0.08
+Productivity,Free,4.18,4.2,-0.02
+Productivity,Paid,4.21,4.2,0.01
+Shopping,Free,4.23,4.37,-0.13
+Shopping,Paid,4.5,4.37,0.13
+Social,Free,4.25,3.98,0.27
+Social,Paid,3.7,3.98,-0.27
+Sports,Free,4.21,4.23,-0.02
+Sports,Paid,4.25,4.23,0.02
+Tools,Free,4.03,4.1,-0.07
+Tools,Paid,4.17,4.1,0.07
+Travel And Local,Free,4.07,4.08,-0.01
+Travel And Local,Paid,4.1,4.08,0.01
+Video Players,Free,4.04,4.07,-0.03
+Video Players,Paid,4.1,4.07,0.03
+Weather,Free,4.23,4.3,-0.07
+Weather,Paid,4.37,4.3,0.07
