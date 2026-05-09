@@ -56,6 +56,13 @@ I cleaned raw Google Play Store app and review data, built a reusable SQLite lay
 - It keeps the ML honest: the model supports interpretation instead of pretending to be the whole project.
 - It finishes with decision-ready outputs, not just notebooks.
 
+## Project Evidence
+
+- [Changelog](CHANGELOG.md) - how the project evolved from cleaning to SQL, modeling, dashboarding, and portfolio packaging
+- [Roadmap](ROADMAP.md) - what would turn this static case study into a stronger analytics product
+- [Validation and boundaries](docs/VALIDATION.md) - what the project proves and what it does not claim
+- [Product memo](memo/product_memo.md) - stakeholder-ready recommendations and limitations
+
 ## Workflow
 
 ```mermaid
